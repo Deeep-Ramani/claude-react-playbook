@@ -1,0 +1,49 @@
+.tracker {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: system-ui, sans-serif;
+}
+.expense-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.expense-form label {
+  display: grid;
+  gap: 4px;
+}
+.expense-form input,
+.expense-form select {
+  padding: 8px;
+  font-size: 16px;
+}
+.expense-form [role="alert"] {
+  color: #b00020;
+  margin: 0;
+}
+.totals,
+.expenses {
+  list-style: none;
+  padding: 0;
+}
+.totals li {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 4px 0;
+}
+.bar {
+  display: block;
+  height: 8px;
+  background: #1f5fbf;
+  border-radius: 4px;
+}
+.expenses li {
+  display: grid;
+  grid-template-columns: 100px 1fr 90px 100px auto;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}

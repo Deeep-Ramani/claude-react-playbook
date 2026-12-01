@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "react-dev": {
+      "command": "node",
+      "args": ["../react-dev-mcp-server/dist/index.js", "."]
+    }
+  }
+}
