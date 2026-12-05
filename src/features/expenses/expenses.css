@@ -47,3 +47,6 @@
   padding: 6px 0;
   border-bottom: 1px solid #eee;
 }
+.expense-form button { justify-self: start; padding: 10px 18px; border: 0; border-radius: 6px; background: #1f5fbf; color: #fff; font-size: 16px; cursor: pointer; }
+.expense-form button:focus-visible, .expenses button:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 2px; }
+.expenses button { border: 0; background: none; color: #b00020; cursor: pointer; }
