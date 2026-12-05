@@ -27,7 +27,11 @@ export function ExpenseTracker({
   const [expenses, setExpenses] = useState<Expense[]>(load);
 
   useEffect(() => {
-    localStorage.setItem(KEY, JSON.stringify(expenses));
+    try {
+      localStorage.setItem(KEY, JSON.stringify(expenses));
+    } catch {
+      // Storage blocked or full: keep working in memory.
+    }
   }, [expenses]);
 
   return (
